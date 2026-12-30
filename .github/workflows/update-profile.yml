@@ -1,0 +1,68 @@
+name: Dynamic Profile Dashboard Updater
+
+on:
+  schedule:
+    # Auto-refresh live telemetry SVGs every 6 hours
+    - cron: '0 */6 * * *'
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: dynamic-profile-updater
+  cancel-in-progress: true
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+jobs:
+  update-dashboard:
+    name: Refresh Dynamic Profile SVG Cards
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate Live GitHub Telemetry SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          python3 scripts/generate_profile_assets.py --out-dir "${RUNNER_TEMP}/dynamic_assets"
+          ls -la "${RUNNER_TEMP}/dynamic_assets"
+
+      - name: Publish SVGs to Orphan dynamic-assets Branch (Preserves Protected main)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          WORK_DIR="${RUNNER_TEMP}/assets_branch"
+          rm -rf "${WORK_DIR}"
+          mkdir -p "${WORK_DIR}"
+          cp "${RUNNER_TEMP}/dynamic_assets/"* "${WORK_DIR}/"
+          touch "${WORK_DIR}/.nojekyll"
+
+          cd "${WORK_DIR}"
+          git init -q -b dynamic-assets
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "chore(profile): refresh live GitHub telemetry SVG cards ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+
+          AUTH_B64=$(printf 'x-access-token:%s' "${GH_TOKEN}" | base64 -w 0)
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${AUTH_B64}" \
+            push --force "https://github.com/${REPO}.git" dynamic-assets:refs/heads/dynamic-assets
+          echo "[OK] Published refreshed dynamic SVG dashboard cards to dynamic-assets branch."
