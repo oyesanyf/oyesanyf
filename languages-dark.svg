@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="188" viewBox="0 0 880 188" role="img" aria-label="Language Distribution for oyesanyf">
+  <defs>
+    <clipPath id="langBarClip">
+      <rect x="20" y="56" width="840" height="14" rx="7"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="879" height="187" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="20" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.4" fill="#e6edf3">LANGUAGE DISTRIBUTION · OWN PUBLIC CODEBASE (259.9 MB)</text>
+  <rect x="20" y="56" width="840" height="14" rx="7" fill="#21262d"/>
+  <g clip-path="url(#langBarClip)">
+    <rect x="20.0" y="56" width="316.7" height="14" fill="#ef4444"/>
+    <rect x="336.7" y="56" width="204.1" height="14" fill="#3572A5"/>
+    <rect x="540.8" y="56" width="186.5" height="14" fill="#dea584"/>
+    <rect x="727.3" y="56" width="79.8" height="14" fill="#e34c26"/>
+    <rect x="807.1" y="56" width="32.8" height="14" fill="#f1e05a"/>
+    <rect x="839.8" y="56" width="5.0" height="14" fill="#60a5fa"/>
+    <rect x="844.9" y="56" width="2.5" height="14" fill="#38bdf8"/>
+    <rect x="847.4" y="56" width="2.5" height="14" fill="#3178c6"/>
+    <rect x="849.9" y="56" width="10.1" height="14" fill="#8b949e"/>
+  </g>
+  <g transform="translate(22, 98)">
+    <circle cx="6" cy="5" r="5" fill="#ef4444"/>
+    <text x="18" y="9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">YARA</text>
+    <text x="18" y="25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">37.7% · 97.9 MB</text>
+  </g>
+  <g transform="translate(232, 98)">
+    <circle cx="6" cy="5" r="5" fill="#3572A5"/>
+    <text x="18" y="9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">Python</text>
+    <text x="18" y="25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">24.3% · 63.2 MB</text>
+  </g>
+  <g transform="translate(442, 98)">
+    <circle cx="6" cy="5" r="5" fill="#dea584"/>
+    <text x="18" y="9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">Rust</text>
+    <text x="18" y="25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">22.2% · 57.6 MB</text>
+  </g>
+  <g transform="translate(652, 98)">
+    <circle cx="6" cy="5" r="5" fill="#e34c26"/>
+    <text x="18" y="9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">HTML</text>
+    <text x="18" y="25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">9.5% · 24.7 MB</text>
+  </g>
+  <g transform="translate(22, 138)">
+    <circle cx="6" cy="5" r="5" fill="#f1e05a"/>
+    <text x="18" y="9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">JavaScript</text>
+    <text x="18" y="25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">3.9% · 10.3 MB</text>
+  </g>
+  <g transform="translate(232, 138)">
+    <circle cx="6" cy="5" r="5" fill="#60a5fa"/>
+    <text x="18" y="9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">Lean</text>
+    <text x="18" y="25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">0.6% · 1.5 MB</text>
+  </g>
+  <g transform="translate(442, 138)">
+    <circle cx="6" cy="5" r="5" fill="#38bdf8"/>
+    <text x="18" y="9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">PowerShell</text>
+    <text x="18" y="25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">0.3% · 873 KB</text>
+  </g>
+  <g transform="translate(652, 138)">
+    <circle cx="6" cy="5" r="5" fill="#3178c6"/>
+    <text x="18" y="9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#e6edf3">TypeScript</text>
+    <text x="18" y="25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#8b949e">0.3% · 656 KB</text>
+  </g>
+</svg>

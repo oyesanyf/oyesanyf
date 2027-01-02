@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="326" viewBox="0 0 880 326" role="img" aria-label="Live Recent Activity for oyesanyf">
+  <rect x="0.5" y="0.5" width="879" height="325" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1"/>
+  <text x="20" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.4" fill="#1f2328">RECENTLY ACTIVE REPOSITORIES &amp; SHIPPED PRS · LIVE FEED</text>
+  <line x1="20" y1="46" x2="860" y2="46" stroke="#d0d7de" stroke-width="1"/>
+  <text x="20" y="62" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="0.6" fill="#656d76">MOST RECENTLY PUSHED REPOS</text>
+  <text x="450" y="62" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="0.6" fill="#656d76">LATEST MERGED PULL REQUESTS</text>
+  <rect x="20" y="68" width="410" height="34" rx="6" fill="#f0f3f6"/>
+  <circle cx="32" cy="81" r="4.5" fill="#f1e05a"/>
+  <text x="44" y="85" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0969da">ModelFusion</text>
+  <text x="420" y="85" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">JavaScript · 1h ago 🛡️</text>
+  <text x="44" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">feat(browser): strict 2-menu HugOS Browser (full karp…</text>
+  
+  <circle cx="32" cy="119" r="4.5" fill="#e34c26"/>
+  <text x="44" y="123" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0969da">acdso</text>
+  <text x="420" y="123" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">HTML · 3h ago 🛡️</text>
+  <text x="44" y="136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">feat(webui): add publication-grade printable reports…</text>
+  <rect x="20" y="144" width="410" height="34" rx="6" fill="#f0f3f6"/>
+  <circle cx="32" cy="157" r="4.5" fill="#3572A5"/>
+  <text x="44" y="161" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0969da">rfchunt</text>
+  <text x="420" y="161" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">Python · 3h ago 🛡️</text>
+  <text x="44" y="174" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">fix(windows): eliminate console popups in RFCHunt sch…</text>
+  
+  <circle cx="32" cy="195" r="4.5" fill="#dea584"/>
+  <text x="44" y="199" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0969da">AgentOctopus</text>
+  <text x="420" y="199" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">Rust · 1d ago 🛡️</text>
+  <text x="44" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">fix(web,harness,skills): eliminate stale pre-upgrade…</text>
+  <rect x="20" y="220" width="410" height="34" rx="6" fill="#f0f3f6"/>
+  <circle cx="32" cy="233" r="4.5" fill="#3178c6"/>
+  <text x="44" y="237" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0969da">magicAIcode</text>
+  <text x="420" y="237" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">TypeScript · 2d ago 🛡️</text>
+  <text x="44" y="250" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">ci(security): add RAPTOR security audit and solo-deve…</text>
+  
+  <circle cx="32" cy="271" r="4.5" fill="#dea584"/>
+  <text x="44" y="275" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#0969da">MusicFusion</text>
+  <text x="420" y="275" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">Rust · 2d ago </text>
+  <text x="44" y="288" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">Enable zero-Xet HTTPS HF auto-downloads and real weig…</text>
+  <rect x="450" y="68" width="410" height="34" rx="6" fill="#f0f3f6"/>
+  <circle cx="462" cy="81" r="4.5" fill="#8250df"/>
+  <text x="474" y="85" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#1f2328">ModelFusion #396</text>
+  <text x="850" y="85" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#1a7f37">Merged · 1h ago</text>
+  <text x="474" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">feat(browser): strict 2-menu HugOS Browser (full karp…</text>
+  
+  <circle cx="462" cy="119" r="4.5" fill="#8250df"/>
+  <text x="474" y="123" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#1f2328">acdso #35</text>
+  <text x="850" y="123" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#1a7f37">Merged · 3h ago</text>
+  <text x="474" y="136" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">feat(webui): add publication-grade printable reports…</text>
+  <rect x="450" y="144" width="410" height="34" rx="6" fill="#f0f3f6"/>
+  <circle cx="462" cy="157" r="4.5" fill="#8250df"/>
+  <text x="474" y="161" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#1f2328">rfchunt #29</text>
+  <text x="850" y="161" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#1a7f37">Merged · 3h ago</text>
+  <text x="474" y="174" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">fix(windows): eliminate console popups in RFCHunt sch…</text>
+  
+  <circle cx="462" cy="195" r="4.5" fill="#8250df"/>
+  <text x="474" y="199" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#1f2328">ModelFusion #395</text>
+  <text x="850" y="199" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#1a7f37">Merged · 7h ago</text>
+  <text x="474" y="212" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">fix(director): Build 461 paid BBP rotation, runtime P…</text>
+  <rect x="450" y="220" width="410" height="34" rx="6" fill="#f0f3f6"/>
+  <circle cx="462" cy="233" r="4.5" fill="#8250df"/>
+  <text x="474" y="237" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#1f2328">ModelFusion #394</text>
+  <text x="850" y="237" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#1a7f37">Merged · 15h ago</text>
+  <text x="474" y="250" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">feat(ide): Build 460 @code Coding Fusion, Auto-Save,…</text>
+  
+  <circle cx="462" cy="271" r="4.5" fill="#8250df"/>
+  <text x="474" y="275" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#1f2328">acdso #34</text>
+  <text x="850" y="275" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#1a7f37">Merged · 17h ago</text>
+  <text x="474" y="288" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#656d76">fix(windows): eliminate all DOS/console window popups…</text>
+</svg>
